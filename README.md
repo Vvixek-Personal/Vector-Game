@@ -91,3 +91,14 @@ Never commit real credentials, private keys, production exports, or local enviro
 Bug reports are most useful when they include the browser and operating system, steps to reproduce, expected behavior, actual behavior, and whether the issue happens in a fresh browser profile. Please avoid including personal data, tokens, or production database contents in an issue.
 
 VECTOR is developed iteratively. Feature descriptions and docs should be updated alongside code changes, and test results should only be reported after the corresponding command has actually been run.
+
+---
+
+## Creator & Brand
+
+**Created and maintained by Vivek Singh**  
+**Glow Labs** — independent software projects and product experiments.
+
+- GitHub: [@Vvixek-Personal](https://github.com/Vvixek-Personal)
+
+© 2026 Vivek Singh · Glow Labs. All rights reserved unless a separate license in this repository states otherwise.
