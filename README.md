@@ -9,6 +9,9 @@
   <img src="https://img.shields.io/github/issues/Vvixek-Personal/Vector-Game?style=for-the-badge&logo=github&label=issues" alt="Open issues" />
   <img src="https://img.shields.io/github/last-commit/Vvixek-Personal/Vector-Game/main?style=for-the-badge&logo=github&label=last%20commit" alt="Last commit" />
   <img src="https://img.shields.io/github/contributors/Vvixek-Personal/Vector-Game?style=for-the-badge&logo=github&label=contributors" alt="Contributors" />
+
+  <img src="https://img.shields.io/github/repo-size/Vvixek-Personal/Vector-Game?style=for-the-badge&label=repo%20size" alt="Repository size" />
+  <img src="https://img.shields.io/github/languages/top/Vvixek-Personal/Vector-Game?style=for-the-badge&label=primary%20language" alt="Primary language" />
 </p>
 <!-- GLOW-LABS-README-HERO:END -->
 
@@ -136,10 +139,13 @@ Keep game rules in the game modules rather than duplicating them in screen compo
 
 No LICENSE file is currently present. All rights remain with the respective copyright holder unless a license is added.
 
-## Creator
+## Maintainer & project links
 
-**Vivek Singh** · **Glow Labs**
+Built by **Vivek Singh** · **Glow Labs**.
 
-GitHub: [@Vvixek-Personal](https://github.com/Vvixek-Personal)
+- **Repository:** [Vector-Game](https://github.com/Vvixek-Personal/Vector-Game)
+- **Issues and feedback:** [Open an issue](https://github.com/Vvixek-Personal/Vector-Game/issues)
+- **Releases:** [View all releases](https://github.com/Vvixek-Personal/Vector-Game/releases)
+- **GitHub profile:** [@Vvixek-Personal](https://github.com/Vvixek-Personal)
 
 © 2026 Vivek Singh · Glow Labs.
