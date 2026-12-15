@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/github/repo-size/Vvixek-Personal/Vector-Game?style=for-the-badge&label=repo%20size" alt="Repository size" />
   <img src="https://img.shields.io/github/languages/top/Vvixek-Personal/Vector-Game?style=for-the-badge&label=primary%20language" alt="Primary language" />
 </p>
+<p align="center"><img src="https://img.shields.io/badge/README-REFRESHED%20DEC%202026-64748B?style=for-the-badge&logo=readthedocs&logoColor=white" alt="README refreshed December 2026" /></p>
 <!-- GLOW-LABS-README-HERO:END -->
 
 <div align="center">
@@ -141,7 +142,9 @@ No LICENSE file is currently present. All rights remain with the respective copy
 
 ## Maintainer & project links
 
-Built by **Vivek Singh** · **Glow Labs**.
+> **Documentation refreshed:** 15 December 2026. This README was checked against the current `main` branch; use the linked Releases page to confirm which packaged builds are published.
+
+Maintained by **Vivek Singh** · **Glow Labs**.
 
 - **Repository:** [Vector-Game](https://github.com/Vvixek-Personal/Vector-Game)
 - **Issues and feedback:** [Open an issue](https://github.com/Vvixek-Personal/Vector-Game/issues)
